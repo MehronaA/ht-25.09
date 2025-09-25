@@ -1,0 +1,14 @@
+C:\Users\Sohibjon\Desktop\home25\bin\Debug\net9.0\home25.exe
+C:\Users\Sohibjon\Desktop\home25\bin\Debug\net9.0\home25.deps.json
+C:\Users\Sohibjon\Desktop\home25\bin\Debug\net9.0\home25.runtimeconfig.json
+C:\Users\Sohibjon\Desktop\home25\bin\Debug\net9.0\home25.dll
+C:\Users\Sohibjon\Desktop\home25\bin\Debug\net9.0\home25.pdb
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.AssemblyInfoInputs.cache
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.AssemblyInfo.cs
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.csproj.CoreCompileInputs.cache
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.dll
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\refint\home25.dll
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.pdb
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\home25.genruntimeconfig.cache
+C:\Users\Sohibjon\Desktop\home25\obj\Debug\net9.0\ref\home25.dll
